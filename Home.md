@@ -1,0 +1,51 @@
+###Http
+
++ [h5](https://github.com/CNFED/awesome-html5#%E7%BD%91%E7%AB%99%E4%B8%8E%E8%B5%84%E6%BA%90)
+
++ [CORS](https://www.w3.org/TR/cors/)
+
+
+###GitHub
+[GitHub](https://github.com/geeeeeeeeek/git-recipes/wiki)
+
+###Javascript
+
++ [jQuery](https://github.com/chokcoco/jQuery-)
+
++ [函数式编程](https://llh911001.gitbooks.io/mostly-adequate-guide-chinese/content/ch1.html)
+
+###Https
+
++ [Https概述](http://www.cnblogs.com/chyingp/p/https-introduction.html)
++ [握手过程](http://www.ruanyifeng.com/blog/2014/02/ssl_tls.html)
++ [SSL证书及加密算法](http://seanlook.com/2015/01/15/openssl-certificate-encryption/)
++ [12306证书](http://www.williamlong.info/archives/3461.html)
+
+###GitBook[#](https://www.gitbook.com/)
+
+
+###mobile
+[Cordova](https://github.com/liubiqu/dev/blob/master/Cordova.md) 
+
+[ReactNative](http://www.gajotres.net/react-native-review-the-transformation-of-mobile-apps/) 
+
+Cross-Platform Framework Comparison: Xamarin vs Titanium vs PhoneGap[#1](http://www.optimusinfo.com/blog/cross-platform-framework-comparison-xamarin-vs-titanium-vs-phonegap/)
+[#2](http://www.cygnet-infotech.com/blog/phonegap-or-titanium-or-xamarin-which-cross-platform-should-you-choose)
+
+
+##About Tech
+
++ [BuiltWith](http://builtwith.com/)
++ [ieee](http://www.ieee.org/)
+
+##About Tech News
+
++ [iyiou](http://www.iyiou.com/)
+
+##About Training
+
++ [Pluralsight](https://www.pluralsight.com/)
+
+##About Job
+
++ [indeed](http://www.indeed.com)
