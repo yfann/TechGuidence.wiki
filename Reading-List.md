@@ -27,11 +27,11 @@
 
 
 ###mobile
-[Cordova](https://github.com/liubiqu/dev/blob/master/Cordova.md) 
++ [Cordova](https://github.com/liubiqu/dev/blob/master/Cordova.md) 
 
-[ReactNative](http://www.gajotres.net/react-native-review-the-transformation-of-mobile-apps/) 
++ [ReactNative](http://www.gajotres.net/react-native-review-the-transformation-of-mobile-apps/) 
 
-Cross-Platform Framework Comparison: Xamarin vs Titanium vs PhoneGap[#1](http://www.optimusinfo.com/blog/cross-platform-framework-comparison-xamarin-vs-titanium-vs-phonegap/)
++ Cross-Platform Framework Comparison: Xamarin vs Titanium vs PhoneGap[#1](http://www.optimusinfo.com/blog/cross-platform-framework-comparison-xamarin-vs-titanium-vs-phonegap/)
 [#2](http://www.cygnet-infotech.com/blog/phonegap-or-titanium-or-xamarin-which-cross-platform-should-you-choose)
 
 
