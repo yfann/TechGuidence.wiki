@@ -1,8 +1,11 @@
-###Http
+###FrontEnd
 
 + [h5](https://github.com/CNFED/awesome-html5#%E7%BD%91%E7%AB%99%E4%B8%8E%E8%B5%84%E6%BA%90)
-
++ [emmet](http://docs.emmet.io/cheat-sheet/)
 + [CORS](https://www.w3.org/TR/cors/)
++ [Regex](http://www.regexlab.com/zh/regref.htm)
++ [Glyphicons](http://www.runoob.com/bootstrap/bootstrap-glyphicons.html)
++ [前端工程师手册](https://leohxj.gitbooks.io/front-end-database/content/html-and-css-basic/index.html)
 
 
 ###GitHub
@@ -35,6 +38,8 @@
 + Cross-Platform Framework Comparison: Xamarin vs Titanium vs PhoneGap[#1](http://www.optimusinfo.com/blog/cross-platform-framework-comparison-xamarin-vs-titanium-vs-phonegap/)
 [#2](http://www.cygnet-infotech.com/blog/phonegap-or-titanium-or-xamarin-which-cross-platform-should-you-choose)
 
+##Projects
++ [code-blast](http://kushagragour.in/code-blast-codemirror/demo/index.html)
 
 ##About Tech
 
