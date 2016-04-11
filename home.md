@@ -31,6 +31,7 @@
 
 ###GitBook[#](https://www.gitbook.com/)
 
++ [LeetCode](https://siddontang.gitbooks.io/leetcode-solution/content/index.html)
 
 ###mobile
 + [Cordova](https://github.com/liubiqu/dev/blob/master/Cordova.md) 
