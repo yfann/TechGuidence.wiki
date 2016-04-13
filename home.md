@@ -10,7 +10,8 @@
 + [LESS](http://less.bootcss.com/)
 + [JSON API](http://jsonapi.org/)
 + [jquery ui events](http://bitsofco.de/jquery-ui-events/)
-+ [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png)
++ [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png) 
+
 ###[SASS](http://www.ruanyifeng.com/blog/2012/06/sass.html)
 + [SASS reference](http://www.sitepoint.com/sass-reference/)
 
