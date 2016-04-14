@@ -27,6 +27,12 @@
     - [python 函数式编程](http://coolshell.cn/articles/10822.html)
     - [傻瓜函数式编程](https://github.com/justinyhuang/Functional-Programming-For-The-Rest-of-Us-Cn/blob/master/FunctionalProgrammingForTheRestOfUs.cn.md)
 
+##Restful API Design
+
++ [WhiteHouse](https://github.com/WhiteHouse/api-standards)
++ [Best Practices](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
++ [Principles of good RESTful API Design](https://codeplanet.io/principles-good-restful-api-design/)
+
 ##Https
 
 + [Https概述](http://www.cnblogs.com/chyingp/p/https-introduction.html)
