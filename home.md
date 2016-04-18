@@ -18,6 +18,8 @@
 ##GitHub
 [GitHub](https://github.com/geeeeeeeeek/git-recipes/wiki)
 
+##[npm](http://javascript.ruanyifeng.com/nodejs/npm.html)
+
 ##Javascript
 
 + [jQuery](https://github.com/chokcoco/jQuery-)
