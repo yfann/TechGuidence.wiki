@@ -6,12 +6,15 @@
 + [Regex](http://www.regexlab.com/zh/regref.htm)
 + [Glyphicons](http://www.runoob.com/bootstrap/bootstrap-glyphicons.html)
 + [前端工程师手册](https://leohxj.gitbooks.io/front-end-database/content/html-and-css-basic/index.html)
-+ [Gulp](https://github.com/nimojs/gulp-book)
+
 + [LESS](http://less.bootcss.com/)
 + [JSON API](http://jsonapi.org/)
 + [jquery ui events](http://bitsofco.de/jquery-ui-events/)
 + [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png) 
 
+###Gulp
++ [gulp-book](https://github.com/nimojs/gulp-book)
++ [use-gulp](https://github.com/Platform-CUF/use-gulp)
 ###H5
 + [h5](https://github.com/CNFED/awesome-html5#%E7%BD%91%E7%AB%99%E4%B8%8E%E8%B5%84%E6%BA%90)
 + [HTML5 For Web Designers](http://html5forwebdesigners.com/history/index.html)
