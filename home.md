@@ -12,6 +12,12 @@
 + [jquery ui events](http://bitsofco.de/jquery-ui-events/)
 + [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png) 
 
+###TypeScript
+
++ [TypeScript手册](https://oyyd.gitbooks.io/typescript-handbook-zh/content/gitbook/interfaces.html)
++ [TypeScript中文指南](https://github.com/vilic/typescript-guide)
++ [TypeScript Handbook](https://github.com/DavidCai1993/typescript-handbook)
+
 ###Gulp
 
 + [gulp-book](https://github.com/nimojs/gulp-book)
