@@ -6,11 +6,10 @@
 + [Regex](http://www.regexlab.com/zh/regref.htm)
 + [Glyphicons](http://www.runoob.com/bootstrap/bootstrap-glyphicons.html)
 + [前端工程师手册](https://leohxj.gitbooks.io/front-end-database/content/html-and-css-basic/index.html)
-
 + [LESS](http://less.bootcss.com/)
 + [JSON API](http://jsonapi.org/)
 + [jquery ui events](http://bitsofco.de/jquery-ui-events/)
-+ [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png) 
++ [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png)
 
 ###TypeScript
 
