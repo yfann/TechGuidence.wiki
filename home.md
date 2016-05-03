@@ -48,7 +48,8 @@
     - [gitbook 函数式编程](https://llh911001.gitbooks.io/mostly-adequate-guide-chinese/content/ch1.html)
     - [python 函数式编程](http://coolshell.cn/articles/10822.html)
     - [傻瓜函数式编程](https://github.com/justinyhuang/Functional-Programming-For-The-Rest-of-Us-Cn/blob/master/FunctionalProgrammingForTheRestOfUs.cn.md)
-
+    - [给 JavaScript 开发者讲讲函数式编程](https://zhuanlan.zhihu.com/p/20824527)
+    - [Functional Programming in Javascript](https://github.com/reactivex/learnrx)
 ##Restful API Design
 
 + [WhiteHouse](https://github.com/WhiteHouse/api-standards)
