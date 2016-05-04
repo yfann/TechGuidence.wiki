@@ -26,7 +26,7 @@
 ###React
 
 + [Redux](http://camsong.github.io/redux-in-chinese/index.html)
-+ 
+
 
 ###Reactive Programming
 
