@@ -16,7 +16,7 @@
 + [TypeScript手册](https://oyyd.gitbooks.io/typescript-handbook-zh/content/gitbook/interfaces.html)
 + [TypeScript中文指南](https://github.com/vilic/typescript-guide)
 + [TypeScript Handbook](https://github.com/DavidCai1993/typescript-handbook)
-
++ [Getting Started With TypeScript](https://basarat.gitbooks.io/typescript/content/docs/getting-started.html)
 ###Gulp
 
 + [gulp-book](https://github.com/nimojs/gulp-book)
