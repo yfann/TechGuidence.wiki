@@ -22,6 +22,7 @@
 + [gulp-book](https://github.com/nimojs/gulp-book)
 + [use-gulp](https://github.com/Platform-CUF/use-gulp)
 + [Gulp 高级技巧](https://csspod.com/advanced-tips-for-using-gulp-js/) [#](https://csspod.com/using-browserify-with-gulp/)
++ [gulp-docs-zh-cn](https://github.com/lisposter/gulp-docs-zh-cn/tree/master/recipes)
 
 ###React
 
