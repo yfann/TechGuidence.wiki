@@ -45,7 +45,7 @@
 
 ###H5
 + [h5](https://github.com/CNFED/awesome-html5#%E7%BD%91%E7%AB%99%E4%B8%8E%E8%B5%84%E6%BA%90)
-
++ [canvas](https://airingursb.gitbooks.io/canvas/content/index.html)
 
 ###[SASS](http://www.ruanyifeng.com/blog/2012/06/sass.html)
 + [SASS reference](http://www.sitepoint.com/sass-reference/)
