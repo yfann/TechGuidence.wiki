@@ -2,3 +2,4 @@
 + [如何减少浏览器repaint和reflow](http://www.cnblogs.com/fullhouse/archive/2012/02/20/2360301.html)
 + [electron](https://github.com/electron/electron/tree/master/docs-translations/zh-CN)
 + [awesome](https://github.com/sindresorhus/awesome#front-end-development)
++ [You Don't Know JS: Types & Grammar](https://github.com/getify/You-Dont-Know-JS/tree/master/types%20%26%20grammar)
