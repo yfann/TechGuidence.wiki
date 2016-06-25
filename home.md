@@ -58,7 +58,7 @@
 ##Javascript
 
 + [jQuery](https://github.com/chokcoco/jQuery-)
-
++ [ES6](http://es6.ruanyifeng.com/#docs)
 
 ##Restful API Design
 
