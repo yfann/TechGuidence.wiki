@@ -11,6 +11,11 @@
 + [jquery ui events](http://bitsofco.de/jquery-ui-events/)
 + [js in one pic](https://github.com/coodict/javascript-in-one-pic/blob/master/js%20in%20one%20pic.png)
 
+###ES6
+
++ [ECMAScript 6 入门](http://es6.ruanyifeng.com/#docs/decorator)
++ [es6features](https://github.com/lukehoban/es6features)
+
 ###TypeScript
 
 + [TypeScript手册](https://oyyd.gitbooks.io/typescript-handbook-zh/content/gitbook/interfaces.html)
@@ -18,6 +23,7 @@
 + [TypeScript Handbook](https://github.com/DavidCai1993/typescript-handbook)
 + [Getting Started With TypeScript](https://basarat.gitbooks.io/typescript/content/docs/getting-started.html)
 + [DeepDrive](https://basarat.gitbooks.io/typescript/content/docs/jsx/tsx.html)
+
 ###Gulp
 
 + [gulp-book](https://github.com/nimojs/gulp-book)
