@@ -23,6 +23,7 @@
 + [TypeScript Handbook](https://github.com/DavidCai1993/typescript-handbook)
 + [Getting Started With TypeScript](https://basarat.gitbooks.io/typescript/content/docs/getting-started.html)
 + [DeepDrive](https://basarat.gitbooks.io/typescript/content/docs/jsx/tsx.html)
++ [TypeScript 2.0](https://zhuanlan.zhihu.com/p/21629069)
 
 ###Gulp
 
