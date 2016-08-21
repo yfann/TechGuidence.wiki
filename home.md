@@ -49,6 +49,9 @@
 + [给 JavaScript 开发者讲讲函数式编程](https://zhuanlan.zhihu.com/p/20824527)
 + [Functional Programming in Javascript (ReactiveX)](https://github.com/reactivex/learnrx)
 
+### Crawler
+
++ [爬虫入门](https://zhuanlan.zhihu.com/p/21479334?refer=passer)
 
 ###H5
 + [h5](https://github.com/CNFED/awesome-html5#%E7%BD%91%E7%AB%99%E4%B8%8E%E8%B5%84%E6%BA%90)
