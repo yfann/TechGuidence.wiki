@@ -102,6 +102,7 @@
 
 + [BuiltWith](http://builtwith.com/)
 + [ieee](http://www.ieee.org/)
++ [ThoughtWorks](https://www.thoughtworks.com/radar)
 
 ##About Tech News
 
